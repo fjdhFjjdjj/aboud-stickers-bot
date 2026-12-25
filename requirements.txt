@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+Pillow
+yt-dlp
+ddgs
+requests
+Flask
+SpeechRecognition
